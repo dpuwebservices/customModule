@@ -19,7 +19,7 @@ export interface SpringshareEquipmentReservationData {
       <div>
         <p>Item: {{ item.title }}</p>
         <p>Reserved at {{ item.location }}</p>
-        <p>From {{ item.fromDate }} to {{ item.toDate }}</p>
+        <p>Pickup on {{ item.fromDate }}</p>
       </div>
     </div>
   `

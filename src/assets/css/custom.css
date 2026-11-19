@@ -507,6 +507,10 @@ nde-account-overview .cards-row-second-section > .account-card-wrapper > ng-comp
   height: 100%;
 }
 
+.ill-card > div, .equipment-card > div {
+  width: 100%;
+}
+
 /* hide this (to fix gap issues in second row) */
 nde-account-overview nde-overview-section {
   display: none;
@@ -517,6 +521,11 @@ nde-account-overview .cards-row-second-section > .cards-column {
   display: none !important;
 }
 
+/* svg logo size */
+.logo-svg {
+  width: 60px;
+  height: auto;
+}
 /* trying to fix spacing and prevent overlap in the header banner at various resolutions */
 @media (min-width: 1280px) {
 
@@ -576,6 +585,11 @@ nde-account-overview .cards-row-second-section > .cards-column {
 
 @media (min-width: 600px) and (max-width: 959.98px) {
 
+
+nde-account-overview .cards-row-second-section > .account-card-wrapper {
+  flex-direction: column;
+}
+
     .search-result-content[_ngcontent-ng-c4253737009] .resource-type-filters-container[_ngcontent-ng-c4253737009] .resource-type-filter-wrapper[_ngcontent-ng-c4253737009] {
         width: clamp(288px, 88.42544317%, 848px);
     }
@@ -597,6 +611,10 @@ nde-account-overview .cards-row-second-section > .cards-column {
 }
 
 @media (max-width: 599.98px) {
+
+nde-account-overview .cards-row-second-section > .account-card-wrapper {
+  flex-direction: column;
+}
     /*
     .resource-type-filters-container {
         position:static;
@@ -607,6 +625,10 @@ nde-account-overview .cards-row-second-section > .cards-column {
 }
 
 @media (max-height: 400px) {
+
+nde-account-overview .cards-row-second-section > .account-card-wrapper {
+  flex-direction: column;
+}
     /*
     .resource-type-filters-container {
         position:static;

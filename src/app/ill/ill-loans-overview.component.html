@@ -23,7 +23,7 @@
       </div>
       <!-- Requests -->
       <hr />
-            <p><strong>Pending Requests</strong></p>
+            <p><strong>My Requests</strong></p>
       <ng-container *ngIf="hasItems(requests); else noRequests">
         <ill-request *ngFor="let request of requests" [item]="request"></ill-request>
       </ng-container>
