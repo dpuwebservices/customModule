@@ -26,14 +26,21 @@
       <hr />
             <p><strong>My Reservations</strong></p>
       <ng-container *ngIf="hasItems(reservations); else noReservations">
-        <equipment-reservation *ngFor="let reservation of reservations" [item]="reservation"></equipment-reservation>
+        <ng-container *ngFor="let reservation of reservations; let isFirst = first">
+          <hr class="item-divider" *ngIf="!isFirst">
+          <equipment-reservation [item]="reservation"></equipment-reservation>
+        </ng-container>
       </ng-container>
+
       <ng-template #noReservations>You have no reservations.</ng-template>
       <hr />
       <!-- Checkouts -->
       <p><strong>My Checked Out Items</strong></p>
       <ng-container *ngIf="hasItems(checkouts); else noCheckouts">
-        <equipment-checkout *ngFor="let checkout of checkouts" [item]="checkout"></equipment-checkout>
+        <ng-container *ngFor="let checkout of checkouts; let isFirst = first">
+          <hr class="item-divider" *ngIf="!isFirst">
+          <equipment-checkout [item]="checkout"></equipment-checkout>
+        </ng-container>
       </ng-container>
       <ng-template #noCheckouts>You have no items checked out. </ng-template>
     </div>

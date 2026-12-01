@@ -17,11 +17,13 @@ export interface IllRequestData {
   template: `
     <div>
       <div>
-        <p>Request Type: {{ item.type }}</p>
-        <p>Title: {{ item.title }}</p>
-        <p>Author: {{ item.author }}</p>
+        <p>{{ item.title }}
+        @if (item.author) {
+          / {{ item.author }}
+        }
+        </p>
         @if (item.status) {
-          <p>Status: {{ item.status }} </p>
+          <p>{{ item.status }}</p>
         }
       </div>
     </div>

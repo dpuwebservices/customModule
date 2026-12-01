@@ -165,5 +165,13 @@
   justify-content:flex-end
 }
 
+hr.item-divider {
+  border: none;
+  height: 1px;
+  width: 50%;
+  margin: 5px auto;
+  background-color: #000;
+}
+
 
   /* Custom Equipment Styles *END* */

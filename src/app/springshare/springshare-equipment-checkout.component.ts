@@ -16,9 +16,9 @@ export interface SpringshareEquipmentCheckoutData {
   template: `
     <div>
       <div>
-        <p>Item: {{ item.title }}</p>
-        <p>Checked out from {{ item.location }}</p>
-        <p>Due: {{ item.due }}.</p>
+        <p>{{ item.title }}</p>
+        <p>Checked out from {{ item.location }} <br />
+        Due {{ item.due }}</p>
       </div>
     </div>
   `

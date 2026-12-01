@@ -11,7 +11,6 @@
       <!-- Globe Icon -->
       <div class="ill-card-logo">
         <!-- SVG logo -->
-<!-- <svg fill="#333333" height="89px" width="89px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 511.999 511.999" xml:space="preserve" stroke="#333333"> -->
 <svg fill="var(--sys-primary)" height="40px" width="40px" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 511.999 511.999" xml:space="preserve" stroke="var(--sys-primary)">
   <g id="SVGRepo_bgCarrier" stroke-width="0"></g>
   <g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g>
@@ -25,21 +24,30 @@
       <hr />
             <p><strong>My Requests</strong></p>
       <ng-container *ngIf="hasItems(requests); else noRequests">
-        <ill-request *ngFor="let request of requests" [item]="request"></ill-request>
+        <ng-container *ngFor="let request of requests; let isFirst = first">
+          <hr class="item-divider" *ngIf="!isFirst">
+          <ill-request [item]="request"></ill-request>
+        </ng-container>
       </ng-container>
       <ng-template #noRequests>You have no requests.</ng-template>
       <hr />
       <!-- Articles -->
       <p><strong>My Articles</strong></p>
       <ng-container *ngIf="hasItems(articles); else noArticles">
-        <ill-article *ngFor="let article of articles" [item]="article"></ill-article>
+        <ng-container *ngFor="let article of articles; let isFirst = first">
+          <hr class="item-divider" *ngIf="!isFirst">
+          <ill-article [item]="article"></ill-article>
+        </ng-container>
       </ng-container>
       <ng-template #noArticles>You have no articles. </ng-template>
       <hr />
       <!-- Loans -->
       <p><strong>My ILL Loans</strong></p>
       <ng-container *ngIf="hasItems(physicals); else noPhysical">
-        <ill-physical *ngFor="let physical of physicals" [item]="physical"></ill-physical>
+        <ng-container *ngFor="let physical of physicals; let isFirst = first">
+          <hr class="item-divider" *ngIf="!isFirst">
+          <ill-physical [item]="physical"></ill-physical>
+        </ng-container>
       </ng-container>
       <ng-template #noPhysical>You have no loans. </ng-template>
       <hr />

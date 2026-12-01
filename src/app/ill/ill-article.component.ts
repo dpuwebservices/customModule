@@ -19,13 +19,15 @@ export interface IllArticleData {
     <div>
       <div>
         <p>
-          Title: <a [href]="item.url" target="_blank">{{ item.title }}</a>
-        </p>
-        <p>Author: {{ item.author }}</p>
-        @if (item.status) {
-          <p>Status: {{ item.status }}</p>
+          <a [href]="item.url" target="_blank">{{ item.title }}</a>
+        @if (item.author) {
+          / {{ item.author }}
         }
-        <p>Expires: {{ item.expires }}.</p>
+        <p>
+        @if (item.status) {
+          {{ item.status }}<br />
+        }
+          Expires {{ item.expires }}</p>
       </div>
     </div>
   `

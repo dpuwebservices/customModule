@@ -18,14 +18,21 @@ export interface IllPhysicalData {
   template: `
     <div>
       <div>
-        <p>Request Type: {{ item.type }}</p>
-        <p>Title: {{ item.title }}</p>
-        <p>Author: {{ item.author }}</p>
-        @if (item.status) {
-          <p>Status: {{ item.status }} </p>
+        <p>
+        {{ item.title }}
+        @if (item.author) {
+          / {{ item.author }}
         }
-        @if (item.dueDate) {
-          <p>Due Date: {{ item.dueDate }} </p>
+        </p>
+        @if (item.status || item.dueDate) {
+          <p>
+          @if (item.status) {
+            {{ item.status }} <br />
+          }
+          @if (item.dueDate) {
+            Due {{ item.dueDate }}
+          }
+          </p>
         }
       </div>
     </div>

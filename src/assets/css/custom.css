@@ -486,14 +486,17 @@ nde-record-availability .availability-status.availability-status .mat-mdc-button
 }
 
 /* make second row of account info display horizontally */
-nde-account-overview .cards-row-second-section > .account-card-wrapper {
+nde-account-overview .cards-row-second-section > .account-card-wrapper, nde-account-overview .cards-row-second-section > .account-card-wrapper > ng-component > * {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem;
 }
 
-nde-account-overview .cards-row-second-section > .account-card-wrapper > ng-component, 
-nde-account-overview .cards-row-second-section > .account-card-wrapper > nde-favorites-overview {
+nde-account-overview .cards-row-second-section > .account-card-wrapper > ng-component {
+  flex: 2;
+}
+ 
+nde-account-overview .cards-row-second-section > .account-card-wrapper > nde-favorites-overview, ill-loans-overview, springshare-equipment-overview {
   flex: 1;
 }
 
@@ -525,6 +528,7 @@ nde-account-overview .cards-row-second-section > .cards-column {
 .logo-svg {
   width: 60px;
   height: auto;
+  padding-bottom: 9px;
 }
 /* trying to fix spacing and prevent overlap in the header banner at various resolutions */
 @media (min-width: 1280px) {
@@ -586,7 +590,7 @@ nde-account-overview .cards-row-second-section > .cards-column {
 @media (min-width: 600px) and (max-width: 959.98px) {
 
 
-nde-account-overview .cards-row-second-section > .account-card-wrapper {
+nde-account-overview .cards-row-second-section > .account-card-wrapper, nde-account-overview .cards-row-second-section > .account-card-wrapper > ng-component > * {
   flex-direction: column;
 }
 
@@ -612,7 +616,7 @@ nde-account-overview .cards-row-second-section > .account-card-wrapper {
 
 @media (max-width: 599.98px) {
 
-nde-account-overview .cards-row-second-section > .account-card-wrapper {
+nde-account-overview .cards-row-second-section > .account-card-wrapper, nde-account-overview .cards-row-second-section > .account-card-wrapper > ng-component > * {
   flex-direction: column;
 }
     /*
@@ -626,7 +630,7 @@ nde-account-overview .cards-row-second-section > .account-card-wrapper {
 
 @media (max-height: 400px) {
 
-nde-account-overview .cards-row-second-section > .account-card-wrapper {
+nde-account-overview .cards-row-second-section > .account-card-wrapper, nde-account-overview .cards-row-second-section > .account-card-wrapper > ng-component > * {
   flex-direction: column;
 }
     /*

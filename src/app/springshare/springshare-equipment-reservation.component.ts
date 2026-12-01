@@ -17,9 +17,9 @@ export interface SpringshareEquipmentReservationData {
   template: `
     <div>
       <div>
-        <p>Item: {{ item.title }}</p>
-        <p>Reserved at {{ item.location }}</p>
-        <p>Pickup on {{ item.fromDate }}</p>
+        <p>{{ item.title }}</p>
+        <p>Reserved at {{ item.location }} <br />
+        Pickup on {{ item.fromDate }}</p>
       </div>
     </div>
   `
