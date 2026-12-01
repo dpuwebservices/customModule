@@ -469,6 +469,11 @@ nde-record-availability .availability-status.availability-status .mat-mdc-button
     text-decoration: none;
 }
 
+/* hide View line in requests box */
+.item-level-request-msg-container {
+    display: none;
+}
+
 /* fix hover color around newspaper search link */
 [data-qa="link-to-newspaper-search"] .mat-mdc-button {
     border-radius: .3125rem;
