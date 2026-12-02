@@ -474,6 +474,31 @@ nde-record-availability .availability-status.availability-status .mat-mdc-button
     display: none;
 }
 
+/* emphasize text to sign in */
+nde-requests nde-notification .notification-text {
+    font-size: 1em !important;
+}
+
+/* fix request hover color */
+.request-button:hover {
+    background-color: #001741 !important;
+}
+
+/* add underline to syndetics links when hovering */
+nde-su-recommendations .unbound_mega a:hover, nde-su-recommendations .unbound_splitdiv a:hover, nde-syndetics-unbound .unbound_mega a:hover, nde-syndetics-unbound .unbound_splitdiv a:hover {
+    text-decoration: underline !important;
+}
+
+.unbound_author_titles_header:not(:first-child), .unbound_award_titles_header, .unbound_similar_display_subtype {
+    color: var(--mat-app-text-color, var(--mat-sys-on-background, inherit)) !important;
+    font-weight: 600 !important;
+}
+
+/* fix syndetics header size */
+nde-syndetics-unbound h4 {
+    font-size: 1em !important;
+}
+
 /* fix hover color around newspaper search link */
 [data-qa="link-to-newspaper-search"] .mat-mdc-button {
     border-radius: .3125rem;
@@ -527,6 +552,11 @@ nde-account-overview nde-overview-section {
 /* make cards-column in second row not display (hide right-hand box to allow left-hand box to fill row) */
 nde-account-overview .cards-row-second-section > .cards-column {
   display: none !important;
+}
+
+/* .menu-option-title { */
+* {
+    font-variant-ligatures: none !important;
 }
 
 /* svg logo size */
