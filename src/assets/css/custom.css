@@ -263,6 +263,7 @@ header.top-bar.header .header-container>div {
 /* add some margin to the logo */
 header.top-bar.header .header-container nde-logo {
     margin-right: 4%;
+    flex-grow: 1 !important;
 }
 
 /* make the logo size consistent with the main library page */
