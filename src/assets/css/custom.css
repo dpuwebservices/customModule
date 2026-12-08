@@ -21,8 +21,10 @@ body {
 
 
 :root {
-    --mdc-text-button-label-text-font: "Rethink Sans", sans-serif;
+    /* added --mat token for compatibility with Angular 20 */
     --mat-text-button-label-text-font: "Rethink Sans", sans-serif;
+    /* remove --mdc token after Feb release */
+    --mdc-text-button-label-text-font: "Rethink Sans", sans-serif;
     --mat-sys-label-large-font: "Rethink Sans", sans-serif;
     /*
     --sys-primary: #003da5;
